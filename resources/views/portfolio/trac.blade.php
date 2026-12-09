@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Karya TRAC Astra | Hizqia Chandra Wiguno</title>
-    <meta name="description" content="Kumpulan karya desain selama magang Marketing Designer di PT Serasi Autoraya (TRAC, Member of Astra), dikelompokkan per jenis media.">
+    <meta name="description" content="Kumpulan karya desain selama magang Marketing Communications di Serasi Autoraya (TRAC, part of Astra), dikelompokkan per jenis media.">
     <link rel="icon" type="image/png" href="{{ asset('images/hizqia_logo_orange.png') }}">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -31,7 +31,7 @@
 
     <div class="font-mono small fw-bold text-uppercase mb-2" style="color:#A83C0C; letter-spacing:.08em;">PT Serasi Autoraya (SERA) &bull; Member of Astra &bull; 2025</div>
     <h1 class="display-6 fw-bold mb-2">Karya TRAC Astra</h1>
-    <p class="text-muted mb-4" style="max-width: 680px;">Marketing Designer Intern. Seluruh karya mengikuti Brand Guidelines Astra (warna resmi, tipografi, logo clearance), dikelompokkan per jenis media.</p>
+    <p class="text-muted mb-4" style="max-width: 680px;">Marketing Communications Intern. Seluruh karya mengikuti Brand Guidelines Astra (warna resmi, tipografi, logo clearance), dikelompokkan per jenis media.</p>
 
     <div class="exp-stat-grid mb-4">
         <div class="exp-stat"><strong>{{ count($works) }}</strong><span>Karya</span></div>

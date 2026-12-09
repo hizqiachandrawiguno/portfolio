@@ -12,9 +12,9 @@
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
     <!-- Primary SEO Meta Tags -->
-    <title>Hizqia Chandra Wiguno | Graphic Designer &amp; Multimedia Specialist</title>
-    <meta name="title" content="Hizqia Chandra Wiguno | Graphic Designer &amp; Multimedia Specialist">
-    <meta name="description" content="Portofolio Resmi Hizqia Chandra Wiguno - Graphic Designer, UI/UX Designer &amp; Video Editor. Lulusan Teknologi Rekayasa Multimedia Polimedia (IPK 3.70) dengan Sertifikasi BNSP.">
+    <title>Hizqia Chandra Wiguno | Graphic Designer | Key Visual &amp; Brand Design</title>
+    <meta name="title" content="Hizqia Chandra Wiguno | Graphic Designer | Key Visual &amp; Brand Design">
+    <meta name="description" content="Portofolio Resmi Hizqia Chandra Wiguno - Graphic Designer (Key Visual &amp; Brand Design). Lulusan Teknologi Rekayasa Multimedia Polimedia (IPK 3.70) dengan Sertifikasi BNSP.">
     <meta name="keywords" content="Hizqia Chandra Wiguno, Hizqia Chandra, Graphic Designer Jakarta, Portfolio Desain Grafis, UI UX Designer Indonesia, Video Editor Jakarta, Polimedia, Teknologi Rekayasa Multimedia, Adobe Photoshop, Premiere Pro, Figma, Desain Brand Identity">
     <meta name="author" content="Hizqia Chandra Wiguno">
     <link rel="canonical" href="https://hizqiachandra.site/">
@@ -29,7 +29,7 @@
     <meta property="og:type" content="profile">
     <meta property="og:site_name" content="Hizqia Chandra Wiguno Portfolio">
     <meta property="og:url" content="https://hizqiachandra.site/">
-    <meta property="og:title" content="Hizqia Chandra Wiguno | Graphic Designer &amp; Multimedia Specialist">
+    <meta property="og:title" content="Hizqia Chandra Wiguno | Graphic Designer | Key Visual &amp; Brand Design">
     <meta property="og:description" content="Eksplorasi karya visual, rekam jejak profesional, brand identity, photo retouching, video editing sinematik, dan interactive showcase oleh Hizqia Chandra Wiguno (IPK 3.70).">
     <meta property="og:image" content="{{ asset('images/hizqia_profile.webp') }}">
     <meta property="og:image:width" content="800">
@@ -43,7 +43,7 @@
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://hizqiachandra.site/">
-    <meta name="twitter:title" content="Hizqia Chandra Wiguno | Graphic Designer &amp; Multimedia Specialist">
+    <meta name="twitter:title" content="Hizqia Chandra Wiguno | Graphic Designer | Key Visual &amp; Brand Design">
     <meta name="twitter:description" content="Portofolio interaktif Graphic Design, UI/UX, dan Video Editing oleh Hizqia Chandra Wiguno (IPK 3.70).">
     <meta name="twitter:image" content="{{ asset('images/hizqia_profile.webp') }}">
     <meta name="twitter:creator" content="@HizqiaChandra">
@@ -58,7 +58,7 @@
           '@id' => 'https://hizqiachandra.site/#person',
           'name' => 'Hizqia Chandra Wiguno',
           'alternateName' => ['Hizqia', 'Hizqia Chandra'],
-          'jobTitle' => 'Graphic Designer & Multimedia Specialist',
+          'jobTitle' => 'Graphic Designer | Key Visual & Brand Design',
           'url' => 'https://hizqiachandra.site',
           'image' => asset('images/hizqia_profile.webp'),
           'email' => 'mailto:hizqiachandrawiguno@gmail.com',
@@ -83,7 +83,7 @@
             'Motion Graphics',
             'Web Development'
           ],
-          'description' => 'Graphic Designer dan Multimedia Specialist lulusan Teknologi Rekayasa Multimedia Polimedia Jakarta (IPK 3.70) dengan sertifikasi BNSP.'
+          'description' => 'Graphic Designer (Key Visual & Brand Design) lulusan Teknologi Rekayasa Multimedia Polimedia Jakarta (IPK 3.70) dengan sertifikasi BNSP.'
         ],
         [
           '@type' => 'WebSite',
@@ -379,8 +379,8 @@
         <div class="hero-topbar"><span class="hchip hchip-cream">Portofolio {{ date('Y') }}</span><span class="hchip hchip-dark"><i class="fa-solid fa-location-dot"></i> Bogor, Indonesia</span></div>
         <div class="hero-info hero-left">
             <ul class="hero-tags">
-                <li><small>Peran</small><b>Graphic &amp; Marketing Designer</b></li>
-                <li><small>Juga</small><b>Multimedia Specialist</b></li>
+                <li><small>Peran</small><b>Graphic Designer</b></li>
+                <li><small>Fokus</small><b>Key Visual &amp; Brand Design</b></li>
             </ul>
             <div class="hero-cta">
                 <a href="#assets" class="hbtn hbtn-solid"><i class="fa-solid fa-arrow-down"></i> Lihat Karya</a>
@@ -537,7 +537,10 @@
                         Semua ({{ count($experiences) }})
                     </button>
                     <button type="button" class="btn btn-sm rounded-pill font-mono px-3 py-2 skill-tab-btn exp-filter-btn" onclick="filterExperiences('Magang', this)">
-                        Magang (3)
+                        Magang ({{ collect($experiences)->where('category', 'Magang')->count() }})
+                    </button>
+                    <button type="button" class="btn btn-sm rounded-pill font-mono px-3 py-2 skill-tab-btn exp-filter-btn" onclick="filterExperiences('Freelance', this)">
+                        Freelance ({{ collect($experiences)->where('category', 'Freelance')->count() }})
                     </button>
                     <button type="button" class="btn btn-sm rounded-pill font-mono px-3 py-2 skill-tab-btn exp-filter-btn" onclick="filterExperiences('Organisasi', this)">
                         Organisasi ({{ collect($experiences)->where('category', 'Organisasi')->count() }})
@@ -781,9 +784,13 @@
                         <p class="text-muted small mb-3 lh-relaxed flex-grow-1" style="font-size: 0.82rem;">{{ $cert['desc'] }}</p>
 
                         <div class="pt-2 mt-auto border-top">
+                            @if(!empty($cert['pdf_url']))
                             <a href="{{ $cert['pdf_url'] }}" target="_blank" class="btn-text-link" style="font-size: 0.84rem;">
                                 Lihat Dokumen PDF <span aria-hidden="true">&nearr;</span>
                             </a>
+                            @else
+                            <span class="small text-muted" style="font-size: 0.8rem;">Sertifikat tersedia di LinkedIn</span>
+                            @endif
                         </div>
                     </div>
                 </div>
@@ -1082,7 +1089,7 @@
                                     </div>
                                 </div>
                                 <div class="col-4">
-                                    <div class="ritistic-thumb-card" onclick="selectDrpArtwork('{{ asset('images/drp_teens_homecoming.webp') }}', 'Disciples Revival Night &quot;Homecoming&quot; 2026', 'Flyer publikasi ibadah kebangunan rohani remaja bersama Kak Gamma di GBI Sawangan, menampilkan warm lighting studio, tipografi brush ekspresif, dan aksen cutout poligon oranye.', 'Event Flyer &amp; Speaker Showcase', this, 'Format: Story Flyer 9:16 &bull; 576 &times; 1024 px')">
+                                    <div class="ritistic-thumb-card" onclick="selectDrpArtwork('{{ asset('images/drp_teens_homecoming.webp') }}', 'Disciples Revival Night &quot;Homecoming&quot; 2026', 'Flyer publikasi ibadah kebangunan rohani remaja bersama Kak Gamma di ERC Sawangan, menampilkan warm lighting studio, tipografi brush ekspresif, dan aksen cutout poligon oranye.', 'Event Flyer &amp; Speaker Showcase', this, 'Format: Story Flyer 9:16 &bull; 576 &times; 1024 px')">
                                         <span class="thumb-badge-new">2026</span>
                                         <img src="{{ asset('images/drp_teens_homecoming.webp') }}" alt="Homecoming Worship Night" class="img-fluid rounded-2 border" loading="lazy" decoding="async">
                                         <span class="thumb-label font-mono">Homecoming</span>
