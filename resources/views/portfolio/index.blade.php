@@ -141,7 +141,7 @@
     <link rel="shortcut icon" type="image/png" href="{{ asset('images/hizqia_logo_orange.png') }}">
 
     <!-- Custom Designer Workspace CSS (Cached Version) -->
-    <link rel="stylesheet" href="{{ asset('css/custom-designer.css') }}?v=2.35.4">
+    <link rel="stylesheet" href="{{ asset('css/custom-designer.css') }}?v=2.36.1">
 
     <!-- Inject Experiences & Projects Data Objects early & Global Filter Functions -->
     <script>
@@ -289,7 +289,7 @@
                 </div>
                 <div class="sidebar-nav-text">
                     <span class="nav-title">Pengalaman</span>
-                    <small class="nav-desc">6 Rekam Jejak & Workflow</small>
+                    <small class="nav-desc">{{ count($experiences) }} Rekam Jejak & Workflow</small>
                 </div>
                 <i class="fa-solid fa-chevron-right nav-arrow"></i>
             </a>
@@ -367,39 +367,54 @@
     <section id="hero" class="hero-section">
         <div class="hero-world" aria-hidden="true">
             <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice">
-                <g class="cl"><path fill="#FFE9C9" opacity=".3" d="M120 170a30 30 0 0 1 56-14a38 38 0 0 1 70 8a26 26 0 0 1 4 52H130a26 26 0 0 1-10-46Z"/></g>
-                <g class="cl cl2"><path fill="#FFE9C9" opacity=".25" d="M640 110a26 26 0 0 1 48-10a32 32 0 0 1 60 6a22 22 0 0 1 2 44H650a22 22 0 0 1-10-40Z"/></g>
-                <circle class="hw" data-k="140" cx="1060" cy="190" r="105" fill="#FFB347" opacity=".55"/>
-                <path class="hw" data-k="90" style="animation-delay:.1s" fill="#D14F18" d="M0 400L150 270 270 360 430 220 590 370 740 280 900 380 1050 300 1200 360V700H0Z"/>
-                <path class="hw" data-k="50" style="animation-delay:.2s" fill="#C24514" d="M0 470L170 380 330 450 500 350 680 460 850 390 1030 465 1200 410V700H0Z"/>
-                <path class="hw" data-k="20" style="animation-delay:.3s" fill="#B03C10" d="M0 540L200 485 380 535 560 480 760 545 960 490 1200 540V700H0Z"/>
+                <path class="hw" data-k="50" fill="#F3E6DA" d="M0 400L150 270 270 360 430 220 590 370 740 280 900 380 1050 300 1200 360V700H0Z"/>
+                <path class="hw" data-k="20" style="animation-delay:.1s" fill="#EFDDCD" d="M0 470L170 380 330 450 500 350 680 460 850 390 1030 465 1200 410V700H0Z"/>
+                <path fill="none" stroke="#E36B32" stroke-opacity=".4" stroke-width="2" d="M580 470C640 430 700 500 780 440C830 400 780 380 770 420C762 460 840 480 940 430S1100 440 1200 360"/>
             </svg>
         </div>
-        <h1 class="hero-mega" aria-label="Hizqia Chandra Wiguno"><span class="hm-top">Chandra Wiguno</span><span class="hm-big">Hizqia</span></h1>
-        <div class="hero-topbar"><span class="hchip hchip-cream">Portofolio {{ date('Y') }}</span><span class="hchip hchip-dark"><i class="fa-solid fa-location-dot"></i> Bogor, Indonesia</span></div>
-        <div class="hero-info hero-left">
-            <ul class="hero-tags">
-                <li><small>Peran</small><b>Graphic Designer</b></li>
-                <li><small>Fokus</small><b>Key Visual &amp; Brand Design</b></li>
-            </ul>
-            <div class="hero-cta">
-                <a href="#assets" class="hbtn hbtn-solid"><i class="fa-solid fa-arrow-down"></i> Lihat Karya</a>
-                <a href="#contact" class="hbtn hbtn-line"><i class="fa-regular fa-envelope"></i> Hubungi Saya</a>
+
+        <nav class="hx-nav" aria-label="Menu utama">
+            <button type="button" class="hx-burger" onclick="openStudioSidebar()" aria-label="Buka menu"><i class="fa-solid fa-bars"></i></button>
+            <a href="#assets">Karya</a><a href="#layers">Pengalaman</a><a href="#properties">Kapabilitas</a><a href="#certificates">Sertifikasi</a><a href="#contact">Kontak</a>
+        </nav>
+
+        <div class="hx-grid">
+            <div class="hx-intro">
+                <span class="hx-chip">Portofolio {{ date('Y') }}</span>
+                <h1 class="hx-title" aria-label="Portofolio {{ $bio['name'] }}"><span>Port</span><span>folio</span></h1>
+                <p class="hx-role">{{ $bio['role'] }}</p>
+                <p class="hx-tag">{{ $bio['catchy_summary'] }}</p>
+                <div class="hero-cta">
+                    <a href="#assets" class="hbtn hbtn-solid">Lihat Karya</a>
+                    <a href="{{ route('download.cv') }}" class="hbtn hbtn-line" download="CV_Hizqia_Chandra_Wiguno.pdf">Unduh CV</a>
+                </div>
+            </div>
+
+            <div class="hx-stage">
+                <div class="hx-hang">
+                    <svg class="hx-burst" viewBox="-50 -50 100 100" aria-hidden="true"><path d="M0-50L8-22 25-43 22-15 48-25 28-3 50 8 24 12 40 35 13 23 12 50 -1 25 -18 45 -16 19 -45 30 -24 8 -50-2 -23-9 -40-32 -13-21Z"/></svg>
+                    <div class="hx-strap" aria-hidden="true"></div>
+                    <svg class="hx-clip" width="76" height="112" viewBox="0 0 76 112" fill="none" stroke="#A79F94" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M8 4H68L46 30H30Z" stroke-width="6"/><rect x="28" y="28" width="20" height="14" rx="3" fill="#8C847B" stroke="none"/>
+                        <path d="M32 42L28 66L24 82M44 42L50 74C54 96 46 106 36 106S24 96 26 90" stroke-width="7"/>
+                    </svg>
+                    <div class="hx-card">
+                        <div class="hx-slot" aria-hidden="true"></div>
+                        <div class="hx-photo"><img src="{{ asset('images/hizqia_hero.webp') }}?v=4" alt="{{ $bio['name'] }}" width="993" height="1367" fetchpriority="high" decoding="async"></div>
+                        <div class="hx-name">{{ $bio['name'] }}</div>
+                        <div class="hx-job">Graphic Designer</div>
+                        <ul class="hx-contact">
+                            <li>Bogor, Indonesia</li>
+                            <li><a href="mailto:{{ $bio['contact']['email'] }}">{{ $bio['contact']['email'] }}</a></li>
+                            <li><a href="{{ $bio['contact']['linkedin'] }}" target="_blank" rel="noopener">linkedin.com/in/hizqiachandrawiguno</a></li>
+                        </ul>
+                        <div class="hx-foot" aria-hidden="true"><div class="hx-bar"></div><p>Desain dengan arah<br>dan tujuan.</p></div>
+                        <svg class="hx-mini" viewBox="-50 -50 100 100" aria-hidden="true"><path d="M0-50L10-18 38-34 24-6 50 8 18 14 26 45 2 22 -20 46 -16 14 -50 10 -22-6 -36-36 -10-18Z"/></svg>
+                    </div>
+                </div>
             </div>
         </div>
-        <div class="hero-info hero-right">
-            <ul class="hero-tags">
-                <li><small>Tersedia</small><b>Full-time 2 Nov 2026</b></li>
-                <li><small>Software</small><b>Photoshop &middot; Illustrator &middot; Premiere</b></li>
-                <li><small>Karya</small><b>{{ count($projects) }} proyek pilihan</b></li>
-            </ul>
-        </div>
-        <div class="hero-figure hw" data-k="25">
-            <img src="{{ asset('images/hizqia_hero.webp') }}?v=4" alt="{{ $bio['name'] }}" class="hero-char" width="993" height="1367" loading="eager" fetchpriority="high" decoding="async">
-        </div>
     </section>
-
-
     <!-- ========================================================================== -->
     <!-- SECTION 2: CURATED PORTFOLIO & CREATIVE WORKS (DIRECT EDITORIAL DISPLAY)   -->
     <!-- ========================================================================== -->
