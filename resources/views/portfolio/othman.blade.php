@@ -88,7 +88,7 @@
         <h1 class="display-6 fw-bold mb-2">Trame: Behind the Weft</h1>
         <p class="mb-4">Proyek konsep &middot; Content series untuk Othman</p>
         <button type="button" class="oth-zoom">
-            <img src="{{ $img('01-case-study') }}" width="1600" height="1200" fetchpriority="high" alt="Ringkasan case study Behind the Weft: judul, insight Instagram, peluang, deliverables, palet warna, dan foto model berjaket garis">
+            <img src="{{ $img('01-case-study') }}" width="1600" height="1200" fetchpriority="high" alt="Ringkasan studi kasus Behind the Weft: judul, insight Instagram, peluang, hasil kerja, palet warna, dan foto model berjaket garis">
         </button>
     </header>
 
@@ -97,7 +97,7 @@
             <div><dt>Role</dt><dd>Graphic Designer (konsep &amp; desain)</dd></div>
             <div><dt>Tipe</dt><dd>Proyek konsep / spec work</dd></div>
             <div><dt>Tahun</dt><dd>2026</dd></div>
-            <div><dt>Deliverables</dt><dd>Feed, Carousel, Reels cover, Lookbook, Standee, Banner e-commerce</dd></div>
+            <div><dt>Hasil kerja</dt><dd>Feed, Carousel, Reels cover, Lookbook, Standee, Banner e-commerce</dd></div>
         </dl>
     </section>
 

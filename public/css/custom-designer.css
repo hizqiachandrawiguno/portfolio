@@ -2791,3 +2791,11 @@ body.nav-on .studio-navbar { transform: translate(-50%, 0); opacity: 1; pointer-
   #experiencesGrid .exp-card { height: auto !important; }
 }
 @media (max-width: 991.98px) { .sidebar-nav-item { padding-block: 8px !important; margin-bottom: 6px !important; } }
+
+/* Karya: penanda Pilihan + blok Peran/Tantangan */
+.pw-pick { display: inline-block; vertical-align: middle; margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: var(--proj-accent); color: #fff; font-size: .62rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; line-height: 1.5; }
+.pw-item-txt strong .pw-pick { display: none; }
+.pw-item-txt .pw-pick { align-self: flex-start; margin: 2px 0 0; }
+.pw-brief { margin: 0 0 14px; padding: 10px 14px; border-left: 3px solid var(--proj-accent); background: rgba(0,0,0,.035); border-radius: 0 10px 10px 0; display: grid; gap: 8px; }
+.pw-brief dt { font-size: .68rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--proj-accent); margin: 0; }
+.pw-brief dd { margin: 0; font-size: .92rem; line-height: 1.5; color: #2a241f; }

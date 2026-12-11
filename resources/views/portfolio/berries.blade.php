@@ -4,32 +4,32 @@
     $pageUrl = route('portfolio.berries');
     $pdfUrl = asset('assets/files/christmas-wrapped-in-berries-carousel.pdf');
     $system = [
-        ['01-whole', '01', 'The base', 'The hero strawberry, seeds and all.', 'Whole strawberry illustration in deep maroon with cream seeds on an evergreen background'],
-        ['02-closeup', '02', 'The close-up', 'A cut half lined with seeds.', 'Strawberry cut in half, showing pink flesh with a ring of tiny seeds, on a cream background'],
-        ['03-burst', '03', 'The burst', 'Seeds pop out for a festive feel.', 'Peach strawberry with a cream leaf crown and faint seeds bursting outward on a maroon background'],
-        ['04-pattern', '04', 'The pattern', 'Seeds settle into a seamless background for posts and stories.', 'Seamless pattern of scattered cream seeds on a dark evergreen background'],
+        ['01-whole', '01', 'Dasar', 'Stroberi utama, lengkap dengan bijinya.', 'Ilustrasi stroberi utuh berwarna marun tua dengan biji krem di atas latar hijau tua'],
+        ['02-closeup', '02', 'Close-up', 'Belahan buah dengan deretan biji.', 'Stroberi dibelah dua, memperlihatkan daging merah muda dengan lingkar biji kecil, di atas latar krem'],
+        ['03-burst', '03', 'Letupan', 'Biji meletup untuk nuansa meriah.', 'Stroberi krem bermahkota daun putih dengan biji samar meletup ke luar di atas latar marun'],
+        ['04-pattern', '04', 'Pola', 'Biji mengendap menjadi latar seamless untuk post dan story.', 'Pola seamless biji krem yang tersebar di atas latar hijau tua'],
     ];
     $colors = [
-        ['Berry Maroon', '#792928'], ['Pine', '#203F35'], ['Evergreen', '#152E22'], ['Cream', '#F5ECD5'],
-        ['Peach', '#E3B590'], ['Flesh Pink', '#E28D8D'], ['Ribbon Red', '#B5303A'], ['Sage', '#A8B4A3'],
+        ['Marun Beri', '#792928'], ['Hijau Pinus', '#203F35'], ['Hijau Tua', '#152E22'], ['Krem', '#F5ECD5'],
+        ['Persik', '#E3B590'], ['Merah Muda Daging', '#E28D8D'], ['Merah Pita', '#B5303A'], ['Hijau Sage', '#A8B4A3'],
     ];
     $lines = [
-        ['All I Want for Christmas Is Berries', 'A twist on a song everyone knows.'],
-        ['Christmas, wrapped in Berries', 'The fruit becomes the gift.'],
-        ['Your cart looks better in red', 'A light nudge to shop.'],
+        ['All I Want for Christmas Is Berries', 'Plesetan dari lagu yang semua orang kenal.'],
+        ['Christmas, wrapped in Berries', 'Buahnya menjadi hadiah.'],
+        ['Your cart looks better in red', 'Dorongan ringan untuk berbelanja.'],
     ];
 @endphp
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Christmas, Wrapped in Berries | Hizqia Chandra Wiguno</title>
-    <meta name="description" content="1 seed, 6 designs. A Christmas campaign concept built from one strawberry seed: illustrations, a seamless pattern, a feed post, an Instagram Story, and the copy that ties them together.">
+    <meta name="description" content="1 biji, 6 desain. Konsep kampanye Natal dari satu biji stroberi: ilustrasi, pola seamless, feed post, Instagram Story, dan copywriting yang menyatukannya.">
     <link rel="canonical" href="{{ $pageUrl }}">
     <meta property="og:type" content="article">
     <meta property="og:title" content="Christmas, Wrapped in Berries | Hizqia Chandra Wiguno">
-    <meta property="og:description" content="1 seed, 6 designs. How a tiny strawberry seed became a whole holiday campaign.">
+    <meta property="og:description" content="1 biji, 6 desain. Bagaimana satu biji stroberi kecil menjadi kampanye Natal utuh.">
     <meta property="og:url" content="{{ $pageUrl }}">
     <meta property="og:image" content="{{ $img('og', 'jpg') }}">
     <meta property="og:image:width" content="1200">
@@ -37,13 +37,13 @@
     <meta property="og:image:alt" content="Feed post and Instagram Story from the Christmas, Wrapped in Berries campaign concept">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Christmas, Wrapped in Berries | Hizqia Chandra Wiguno">
-    <meta name="twitter:description" content="1 seed, 6 designs. How a tiny strawberry seed became a whole holiday campaign.">
+    <meta name="twitter:description" content="1 biji, 6 desain. Bagaimana satu biji stroberi kecil menjadi kampanye Natal utuh.">
     <meta name="twitter:image" content="{{ $img('og', 'jpg') }}">
     <link rel="icon" type="image/png" href="{{ asset('images/hizqia_logo_orange.png') }}">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <link rel="stylesheet" href="{{ asset('css/custom-designer.css') }}?v=2.36.1">
+    <link rel="stylesheet" href="{{ asset('css/custom-designer.css') }}?v=2.37.0">
     <style>
         /* palet proyek, hanya di halaman ini */
         .ber { --ber-ink: #1A1411; --ber-maroon: #792928; --ber-pine: #203F35; --ber-cream: #F5ECD5; --ber-peach: #E3B590; max-width: 1100px; color: var(--ber-ink); }
@@ -115,53 +115,53 @@
 </head>
 <body>
 <main class="container py-5 ber">
-    <a href="{{ route('portfolio.home') }}#proj-berries" class="btn-text-link d-inline-block mb-4">&larr; Back to portfolio</a>
+    <a href="{{ route('portfolio.home') }}#proj-berries" class="btn-text-link d-inline-block mb-4">&larr; Kembali ke Portofolio</a>
 
     <header class="ber-hero">
         <div>
             <div class="font-mono small fw-bold text-uppercase mb-2 ber-kicker">A Christmas campaign concept</div>
-            <h1 class="display-5 fw-bold mb-3">1 seed, 6 designs.</h1>
-            <p class="ber-lede mb-0">How a tiny strawberry seed became a whole holiday campaign.</p>
+            <h1 class="display-5 fw-bold mb-3">1 biji, 6 desain.</h1>
+            <p class="ber-lede mb-0">Bagaimana satu biji stroberi kecil menjadi kampanye Natal utuh.</p>
         </div>
         <div class="ber-tilt">
             <button type="button" class="ber-zoom">
-                <img src="{{ $img('05-post') }}" width="1440" height="1800" fetchpriority="high" alt="Instagram feed post reading All I Want for Christmas Is Berries, with a peach strawberry tied in a red ribbon on a maroon background">
+                <img src="{{ $img('05-post') }}" width="1440" height="1800" fetchpriority="high" alt="Feed Instagram bertuliskan All I Want for Christmas Is Berries, dengan stroberi krem berpita merah di atas latar marun">
             </button>
         </div>
     </header>
 
-    <section aria-label="Project info">
+    <section aria-label="Info proyek">
         <dl class="ber-info">
-            <div><dt>Role</dt><dd>Illustration, layout &amp; copywriting (solo)</dd></div>
-            <div><dt>Tools</dt><dd>Adobe Illustrator</dd></div>
-            <div><dt>Deliverables</dt><dd>3 illustrations, 1 seamless pattern, 1 feed post (4:5), 1 Instagram Story (9:16)</dd></div>
-            <div><dt>Year</dt><dd>2026</dd></div>
+            <div><dt>Peran</dt><dd>Ilustrasi, layout &amp; copywriting (solo)</dd></div>
+            <div><dt>Alat</dt><dd>Adobe Illustrator</dd></div>
+            <div><dt>Hasil kerja</dt><dd>3 ilustrasi, 1 pola seamless, 1 feed post (4:5), 1 Instagram Story (9:16)</dd></div>
+            <div><dt>Tahun</dt><dd>2026</dd></div>
         </dl>
     </section>
 
     <section>
-        <h2>It all starts with a seed.</h2>
-        <p>A tiny detail nobody notices, turned into the thread that ties the whole campaign together: from the whole fruit, to a close-up, to seeds bursting out and finally settling into a pattern.</p>
+        <h2>Semua berawal dari satu biji.</h2>
+        <p>Detail kecil yang nyaris tak terlihat, saya jadikan benang merah seluruh kampanye: dari buah utuh, ke close-up, ke biji yang meletup, lalu mengendap menjadi pola.</p>
         <div class="ber-seq mt-4">
             <figure>
-                <img src="{{ $img('01-whole') }}" width="1200" height="1500" loading="lazy" decoding="async" alt="Whole strawberry illustration">
-                <figcaption class="font-mono">01 Whole</figcaption>
+                <img src="{{ $img('01-whole') }}" width="1200" height="1500" loading="lazy" decoding="async" alt="Ilustrasi stroberi utuh">
+                <figcaption class="font-mono">01 Utuh</figcaption>
             </figure>
             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
             <figure>
-                <img src="{{ $img('02-closeup') }}" width="1200" height="1500" loading="lazy" decoding="async" alt="Close-up of a strawberry cut in half">
+                <img src="{{ $img('02-closeup') }}" width="1200" height="1500" loading="lazy" decoding="async" alt="Close-up stroberi yang dibelah dua">
                 <figcaption class="font-mono">02 Close-up</figcaption>
             </figure>
             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
             <figure>
-                <img src="{{ $img('03-burst') }}" width="1200" height="1500" loading="lazy" decoding="async" alt="Strawberry with seeds bursting outward">
-                <figcaption class="font-mono">03 Burst</figcaption>
+                <img src="{{ $img('03-burst') }}" width="1200" height="1500" loading="lazy" decoding="async" alt="Stroberi dengan biji yang meletup ke luar">
+                <figcaption class="font-mono">03 Letupan</figcaption>
             </figure>
         </div>
     </section>
 
     <section>
-        <h2>From the outside in.</h2>
+        <h2>Dari luar ke dalam.</h2>
         <div class="ber-grid">
             @foreach($system as [$file, $num, $name, $note, $alt])
             <figure>
@@ -178,41 +178,41 @@
         <div class="font-mono small fw-bold mb-2 ber-kicker">Flat shapes + soft grain texture</div>
         <figure class="ber-wide">
             <button type="button" class="ber-zoom">
-                <img src="{{ $img('01-detail') }}" width="1600" height="800" loading="lazy" decoding="async" alt="Close-up of the strawberry body showing flat cream seed shapes and the soft grain texture">
+                <img src="{{ $img('01-detail') }}" width="1600" height="800" loading="lazy" decoding="async" alt="Close-up badan stroberi memperlihatkan bentuk biji krem yang flat dan tekstur grain lembut">
             </button>
         </figure>
     </section>
 
     <section>
-        <h2>Round 1 vs Final</h2>
+        <h2>Ronde 1 vs Final</h2>
         <div class="ber-pair">
             <figure>
-                <span class="ber-tag font-mono">Round 1</span>
+                <span class="ber-tag font-mono">Ronde 1</span>
                 <button type="button" class="ber-zoom">
-                    <img src="{{ $img('round1') }}" width="1200" height="1500" loading="lazy" decoding="async" alt="Round 1: strawberry in soft pastel pink and sage tones on a muted teal background">
+                    <img src="{{ $img('round1') }}" width="1200" height="1500" loading="lazy" decoding="async" alt="Ronde 1: stroberi dalam warna pastel merah muda dan sage di atas latar teal redup">
                 </button>
             </figure>
             <figure>
                 <span class="ber-tag is-final font-mono">Final</span>
                 <button type="button" class="ber-zoom">
-                    <img src="{{ $img('01-whole') }}" width="1200" height="1500" loading="lazy" decoding="async" alt="Final: strawberry in deep maroon with an evergreen leaf crown on a dark green background">
+                    <img src="{{ $img('01-whole') }}" width="1200" height="1500" loading="lazy" decoding="async" alt="Final: stroberi marun tua dengan mahkota daun hijau di atas latar hijau tua">
                 </button>
             </figure>
         </div>
-        <p class="mt-4 mb-0">Soft pastels felt calm, but too quiet for Christmas. Deeper reds and evergreens read faster on a small screen and feel instantly festive, while cream and peach keep the illustrations warm and friendly.</p>
+        <p class="mt-4 mb-0">Pastel lembut terasa tenang, tapi terlalu sepi untuk Natal. Merah dan hijau yang lebih dalam lebih cepat terbaca di layar kecil dan langsung terasa meriah, sementara krem dan persik menjaga ilustrasi tetap hangat dan ramah.</p>
     </section>
 
     <section>
-        <h2>Bold, deep, and festive.</h2>
+        <h2>Berani, dalam, dan meriah.</h2>
         <ul class="ber-swatches">
             @foreach($colors as [$name, $hex])
-            <li><span class="ber-dot" style="background: {{ $hex }};" role="img" aria-label="{{ $name }} swatch"></span><b>{{ $name }}</b><code>{{ $hex }}</code></li>
+            <li><span class="ber-dot" style="background: {{ $hex }};" role="img" aria-label="Swatch {{ $name }}"></span><b>{{ $name }}</b><code>{{ $hex }}</code></li>
             @endforeach
         </ul>
     </section>
 
     <section>
-        <h2>Short lines, with a wink.</h2>
+        <h2>Kalimat pendek, dengan kedipan.</h2>
         <div class="ber-quotes">
             @foreach($lines as [$quote, $note])
             <div class="ber-quote"><q>{{ $quote }}</q><p>{{ $note }}</p></div>
@@ -221,17 +221,17 @@
     </section>
 
     <section>
-        <h2>The final pieces</h2>
+        <h2>Desain akhir</h2>
         <div class="ber-finals">
             <figure>
                 <button type="button" class="ber-zoom">
-                    <img src="{{ $img('05-post') }}" width="1440" height="1800" loading="lazy" decoding="async" alt="Final feed post, 4:5: All I Want for Christmas Is Berries on a maroon background">
+                    <img src="{{ $img('05-post') }}" width="1440" height="1800" loading="lazy" decoding="async" alt="Feed post final 4:5: All I Want for Christmas Is Berries di atas latar marun">
                 </button>
                 <figcaption class="font-mono">Feed post, 4:5</figcaption>
             </figure>
             <figure>
                 <button type="button" class="ber-zoom">
-                    <img src="{{ $img('06-story') }}" width="1080" height="1920" loading="lazy" decoding="async" alt="Final Instagram Story, 9:16: Christmas, wrapped in Berries on an evergreen background with a maroon strawberry tied in a peach ribbon">
+                    <img src="{{ $img('06-story') }}" width="1080" height="1920" loading="lazy" decoding="async" alt="Instagram Story final 9:16: Christmas, wrapped in Berries di atas latar hijau tua dengan stroberi marun berpita persik">
                 </button>
                 <figcaption class="font-mono">Instagram Story, 9:16</figcaption>
             </figure>
@@ -240,32 +240,32 @@
 
     @if($hasMockup)
     <section>
-        <h2>How it lives on a phone.</h2>
+        <h2>Tampilannya di ponsel.</h2>
         <figure>
             <button type="button" class="ber-zoom">
-                <img src="{{ $img('mockup-phone') }}" width="1600" height="900" loading="lazy" decoding="async" alt="Phone mockups showing the feed post in an Instagram feed and the Story on a story screen, from the fictional account seasonssweetest">
+                <img src="{{ $img('mockup-phone') }}" width="1600" height="900" loading="lazy" decoding="async" alt="Mockup ponsel yang menampilkan feed post di feed Instagram dan Story di layar story, dari akun fiktif seasonssweetest">
             </button>
         </figure>
     </section>
     @endif
 
     <section class="ber-end">
-        <h2>What I took from it</h2>
-        <p>This project showed me how one small, consistent idea can carry an entire campaign, from illustration to layout to copy.</p>
-        <a class="btn btn-accent" href="{{ $pdfUrl }}" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf me-1"></i> View the full carousel (PDF)</a>
+        <h2>Yang saya dapat</h2>
+        <p>Proyek ini menunjukkan bagaimana satu ide kecil yang konsisten bisa menopang seluruh kampanye, dari ilustrasi, layout, sampai copywriting.</p>
+        <a class="btn btn-accent" href="{{ $pdfUrl }}" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf me-1"></i> Lihat carousel lengkap (PDF)</a>
     </section>
 
-    <p class="ber-credit">Personal concept project. No brand or client involved; &ldquo;seasonssweetest&rdquo; is a fictional account.</p>
+    <p class="ber-credit">Proyek konsep pribadi. Tidak melibatkan brand atau klien; &ldquo;seasonssweetest&rdquo; adalah akun fiktif.</p>
 
-    <nav class="d-flex flex-wrap justify-content-between gap-3 mt-3" aria-label="Project navigation">
-        <a href="{{ route('portfolio.home') }}#proj-berries" class="btn-text-link">&larr; Back to portfolio</a>
-        <a href="{{ route('portfolio.othman') }}" class="btn-text-link">Next project: Othman &mdash; Trame: Behind the Weft &rarr;</a>
+    <nav class="d-flex flex-wrap justify-content-between gap-3 mt-3" aria-label="Navigasi proyek">
+        <a href="{{ route('portfolio.home') }}#proj-berries" class="btn-text-link">&larr; Kembali ke Portofolio</a>
+        <a href="{{ route('portfolio.othman') }}" class="btn-text-link">Proyek berikutnya: Othman &mdash; Trame: Behind the Weft &rarr;</a>
     </nav>
 </main>
 
-<dialog id="berLightbox" aria-label="Enlarged image">
+<dialog id="berLightbox" aria-label="Gambar diperbesar">
     <img src="data:," alt="" width="1" height="1" loading="lazy">
-    <button type="button">Close</button>
+    <button type="button">Tutup</button>
 </dialog>
 
 <script>

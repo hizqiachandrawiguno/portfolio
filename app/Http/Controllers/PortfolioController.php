@@ -497,7 +497,7 @@ class PortfolioController extends Controller
                 'category_label' => 'Graphic Design / Social Media Design',
                 'action_type' => 'page',
                 'page_url' => route('portfolio.othman'),
-                'btn_text' => 'Lihat Case Study',
+                'btn_text' => 'Lihat Studi Kasus',
                 'btn_icon' => 'fa-arrow-right',
                 'image' => asset('assets/img/othman/08-cover-169.webp'),
                 'thumb' => asset('assets/img/othman/03-carousel-1.webp'),
@@ -519,30 +519,30 @@ class PortfolioController extends Controller
                 'category_label' => 'Illustration / Social Media Design / Copywriting',
                 'action_type' => 'page',
                 'page_url' => route('portfolio.berries'),
-                'btn_text' => 'View Case Study',
+                'btn_text' => 'Lihat Studi Kasus',
                 'btn_icon' => 'fa-arrow-right',
                 'image' => asset('assets/img/berries/05-post.webp'),
                 'thumb' => asset('assets/img/berries/05-post.webp'),
-                'image_alt' => 'Feed post reading All I Want for Christmas Is Berries, with a peach strawberry tied in a red ribbon on a maroon background',
+                'image_alt' => 'Feed post bertuliskan All I Want for Christmas Is Berries, dengan stroberi krem berpita merah di atas latar marun',
                 'image_width' => 1440,
                 'image_height' => 1800,
                 'is_featured' => false,
-                'short_desc' => '1 seed, 6 designs: a holiday campaign built from the tiniest detail.',
-                'full_desc' => '1 seed, 6 designs: a holiday campaign built from the tiniest detail.',
+                'short_desc' => '1 biji, 6 desain: kampanye Natal yang dibangun dari detail terkecil.',
+                'full_desc' => '1 biji, 6 desain: kampanye Natal yang dibangun dari detail terkecil.',
                 'tags' => ['Adobe Illustrator'],
                 'accent' => '#792928'
             ],
 
-            // SOROTAN ATAS: KOPI KENANGAN AVOCADO COFFEE (DESIGN TEST MAGANGHUB)
+            // SOROTAN ATAS: KOPI KENANGAN AVOCADO COFFEE (PROYEK KONSEP MAGANGHUB)
             [
                 'id' => 'proj-avocado',
                 'case_study' => [
-                    'context' => 'Design test untuk seleksi MagangHub: relaunch resep baru Avocado Coffee (v2) dari Kopi Kenangan, dengan ide "Mantan Favoritmu balik, kali ini lebih baik". Dibuat sebagai tes desain, bukan materi resmi Kopi Kenangan.',
+                    'context' => 'Proyek konsep untuk seleksi MagangHub: relaunch resep baru Avocado Coffee (v2) dari Kopi Kenangan, dengan ide "Mantan Favoritmu balik, kali ini lebih baik". Dibuat sebagai proyek konsep, bukan materi resmi Kopi Kenangan.',
                     'problem' => 'Produk lama kembali dengan resep baru. Pesan perubahannya (espresso lebih seimbang, alpukat lebih banyak, susu segar) harus langsung terbaca, dan satu visual harus bekerja di poster, feed, banner, serta tampilan aplikasi.',
                     'solution' => 'Saya memakai latar merah marun khas brand dengan cahaya di belakang gelas, headline serif tebal "Avocado Coffee" dengan aksen kuning, dan tiga keunggulan produk sebagai callout berpanah yang mengelilingi foto gelas. Stempel "Resep Baru v2 2026" dan label "New Recipe" menandai pembaruan. Materi lalu diterapkan ke mockup Kenangan App: home banner, pop-up, dan splash ad, plus animasi singkat.',
-                    'result' => 'Satu paket materi relaunch yang konsisten: poster 9:16, feed 4:5, banner 16:9, mockup aplikasi, dan animasi. Ini hasil design test, bukan kampanye yang tayang.',
+                    'result' => 'Satu paket materi relaunch yang konsisten: poster 9:16, feed 4:5, banner 16:9, mockup aplikasi, dan animasi. Ini proyek konsep, bukan kampanye yang tayang.',
                 ],
-                'title' => 'Kopi Kenangan - Relaunch Avocado Coffee (Design Test)',
+                'title' => 'Kopi Kenangan - Relaunch Avocado Coffee',
                 'category' => 'graphic',
                 'category_label' => 'Design Test MagangHub (Konsep)',
                 'action_type' => 'modal',
@@ -553,8 +553,8 @@ class PortfolioController extends Controller
                 'is_featured' => true,
                 'grid_class' => 'col-12',
                 'card_layout' => 'featured',
-                'short_desc' => 'Design test MagangHub: relaunch resep baru Avocado Coffee dengan poster 9:16, feed 4:5, banner 16:9, mockup Kenangan App, dan animasi singkat.',
-                'full_desc' => 'Design test untuk MagangHub: relaunch Avocado Coffee v2 dari Kopi Kenangan. Terdiri dari poster 9:16, feed 4:5, banner 16:9, mockup home banner, pop-up, dan splash ad di Kenangan App, serta animasi singkat. Dibuat sebagai tes desain, bukan materi resmi.',
+                'short_desc' => 'Proyek konsep untuk seleksi MagangHub: relaunch resep baru Avocado Coffee dengan poster 9:16, feed 4:5, banner 16:9, mockup Kenangan App, dan animasi singkat.',
+                'full_desc' => 'Proyek konsep untuk seleksi MagangHub: relaunch Avocado Coffee v2 dari Kopi Kenangan. Terdiri dari poster 9:16, feed 4:5, banner 16:9, mockup home banner, pop-up, dan splash ad di Kenangan App, serta animasi singkat. Dibuat sebagai proyek konsep, bukan materi resmi.',
                 'tags' => ['Photoshop', 'Illustrator', 'Motion'],
                 'accent' => '#7F1618',
                 'gallery_items' => [
@@ -954,6 +954,32 @@ class PortfolioController extends Controller
                 'accent' => '#D97706'
             ]
         ];
+
+        // Urutan, label seragam "[Jenis pekerjaan] · [Status]", penanda Pilihan, dan blok konteks singkat.
+        // Status hanya: Magang, Freelance, Organisasi, Proyek Konsep. "[ISI ...]" = menunggu diisi pemilik.
+        $meta = [
+            'proj-berries'        => ['Ilustrasi & Desain Media Sosial · Proyek Konsep', 'Ilustrasi, layout, dan copywriting (solo).', 'Mengubah satu detail kecil, biji stroberi, menjadi kampanye Natal utuh yang konsisten di ilustrasi, pola, feed, dan Story.'],
+            'proj-othman'         => ['Desain Grafis & Media Sosial · Proyek Konsep', 'Konsep konten, desain feed, carousel, dan layout materi koleksi.', 'Menceritakan proses di balik kain setiap jaket dalam satu seri konten yang konsisten di banyak format.'],
+            'proj-trac-astra'     => ['Key Visual & Materi Booth · Magang', 'Desainer key visual dan materi booth (tenda, standing banner, flyer, hangtag).', 'Patuh pada brand guideline Astra yang ketat, tapi tetap terbaca dalam hitungan detik di tengah visual festival yang ramai.'],
+            'proj-traveloka'      => ['Kampanye Media Sosial · Proyek Konsep', 'Desainer key visual dan photo compositing (proyek mandiri).', 'Membuat feed travel yang menghentikan scroll dan mengarahkan orang ke aplikasi, bukan sekadar memamerkan pemandangan.'],
+            'proj-avocado'        => ['Kampanye Media Sosial · Proyek Konsep', 'Desainer visual: poster, feed, banner, mockup aplikasi, dan animasi singkat.', 'Pesan resep baru harus langsung terbaca, dan satu visual harus bekerja di poster, feed, banner, dan tampilan aplikasi.'],
+            'proj-ritistic'       => ['Identitas Visual & Desain Grafis · [ISI status]', 'Desainer grafis: poster hari besar dan kartu profil anggota.', 'Desain dibuat banyak orang, sehingga logo, warna, dan susunan nama sering tidak seragam antar unggahan.'],
+            'proj-drp-social'     => ['Desain Media Sosial & Acara · Organisasi', 'Desainer media sosial dan identitas tahunan 2026.', 'Menjaga konten mingguan tidak monoton bagi audiens Gen-Z, sambil membangun identitas tahunan yang kuat.'],
+            'proj-estate'         => ['Kampanye Edukasi Warga · Proyek Konsep', 'Perancang konsep dan desainer kampanye: poster, feed, story, banner web.', 'Pesan pilah sampah mudah dianggap rumit dan membosankan, sementara materinya harus tersebar di banyak format.'],
+            'proj-pintarbaca'     => ['Media Pembelajaran Interaktif · [ISI status]', 'Perancang UI dan pengembang web (Laravel, Bootstrap).', 'Membuat anak usia dini mudah berinteraksi dengan tombol suku kata yang besar dan berkontras tinggi.'],
+            'proj-erc'            => ['Portal Web Komunitas · [ISI status]', 'Perancang UI/UX dan pengembang web.', 'Jadwal ibadah dan warta mingguan harus nyaman diakses jemaat dari berbagai ukuran layar.'],
+            'proj-dot-web'        => ['Platform Web Komunitas Remaja · [ISI status]', 'Perancang dan pengembang platform web.', 'Menyatukan informasi komunitas, daftar cell, galeri, dan dashboard admin dalam satu platform.'],
+            'proj-eleccion'       => ['Editing Video Live Worship · [ISI status]', 'Videografer, editor video, dan desainer thumbnail.', 'Menyelaraskan pergantian multi-kamera dengan tempo lagu dan menjaga pencahayaan sinematik tetap seimbang.'],
+            'proj-anak-bertanya'  => ['Video Edukasi Anak & Motion Graphic · [ISI status]', 'Editor video dan motion designer.', 'Menjaga fokus dan retensi anak lewat video edukasi berdurasi 10:49.'],
+        ];
+        $order = array_flip(['proj-berries', 'proj-othman', 'proj-trac-astra', 'proj-traveloka', 'proj-avocado', 'proj-ritistic', 'proj-drp-social', 'proj-estate']);
+        foreach ($projects as $i => &$p) {
+            [$p['category_label'], $p['role'], $p['challenge']] = $meta[$p['id']];
+            $p['pick'] = isset($order[$p['id']]) && $order[$p['id']] < 3;
+            $p['_o'] = $order[$p['id']] ?? 100 + $i;
+        }
+        unset($p);
+        usort($projects, fn ($a, $b) => $a['_o'] <=> $b['_o']);
 
         return view('portfolio.index', compact('bio', 'skills', 'experiences', 'certificates', 'projects'));
     }

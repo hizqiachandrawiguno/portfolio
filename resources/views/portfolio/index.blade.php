@@ -141,7 +141,7 @@
     <link rel="shortcut icon" type="image/png" href="{{ asset('images/hizqia_logo_orange.png') }}">
 
     <!-- Custom Designer Workspace CSS (Cached Version) -->
-    <link rel="stylesheet" href="{{ asset('css/custom-designer.css') }}?v=2.36.1">
+    <link rel="stylesheet" href="{{ asset('css/custom-designer.css') }}?v=2.37.0">
 
     <!-- Inject Experiences & Projects Data Objects early & Global Filter Functions -->
     <script>
@@ -443,6 +443,7 @@
                                 <img src="{{ $project['thumb'] ?? $project['image'] }}" alt="" loading="lazy" decoding="async" width="56" height="56">
                                 <span class="pw-item-txt">
                                     <strong class="font-heading">{{ \Illuminate\Support\Str::before($project['title'], ' - ') }}</strong>
+                                    @if(!empty($project['pick']))<span class="pw-pick font-mono">Pilihan</span>@endif
                                     <small>{{ $project['category_label'] }}</small>
                                     <em>{{ $project['short_desc'] }}</em>
                                 </span>
@@ -502,17 +503,18 @@
                         @endif
 
                         <div class="pw-info">
-                            <div class="pw-kicker font-mono">{{ $project['category_label'] }}</div>
+                            <div class="pw-kicker font-mono">{{ $project['category_label'] }}@if(!empty($project['pick'])) <span class="pw-pick font-mono">Pilihan</span>@endif</div>
                             <h3 class="font-heading">{{ $project['title'] }}</h3>
+                            <dl class="pw-brief">
+                                <div><dt class="font-mono">Peran</dt><dd>{{ $project['role'] }}</dd></div>
+                                <div><dt class="font-mono">Tantangan</dt><dd>{{ $project['challenge'] }}</dd></div>
+                            </dl>
                             @if(!empty($project['case_study']))
                                 @include('portfolio.partials.case-study', ['cs' => $project['case_study']])
                             @else
                                 <p class="pw-desc">{{ $project['full_desc'] }}</p>
                             @endif
-                            @if($isVideo && !empty($project['video_role']))
-                                <p class="pw-meta"><strong>Peran:</strong> {{ $project['video_role'] }}</p>
-                            @endif
-                            <p class="pw-meta"><strong>Software:</strong> {{ implode(', ', $project['tags']) }}</p>
+                                                        <p class="pw-meta"><strong>Software:</strong> {{ implode(', ', $project['tags']) }}</p>
                             @if($isVideo)
                             <button type="button" class="btn btn-accent btn-sm" onclick="openVideoModal('{{ $project['id'] }}')"><i class="fa-solid {{ $project['btn_icon'] ?? 'fa-circle-play' }} me-1"></i> Detail &amp; Workflow</button>
                             @elseif($isPage)
@@ -1176,7 +1178,7 @@
 
 
     <!-- ========================================================================== -->
-    <!-- 2B. KOPI KENANGAN (AVOCADO COFFEE DESIGN TEST) GALLERY MODAL               -->
+    <!-- 2B. KOPI KENANGAN (AVOCADO COFFEE) GALLERY MODAL               -->
     <!-- ========================================================================== -->
     @php
         $avocado = collect($projects)->firstWhere('id', 'proj-avocado');
@@ -1188,7 +1190,7 @@
                     <span class="badge bg-accent text-white font-mono px-3 py-2 rounded-pill">
                         <i class="fa-solid fa-palette me-1"></i> KAMPANYE &amp; SOSIAL MEDIA
                     </span>
-                    <h3 class="h4 fw-bold text-dark mb-0">Kopi Kenangan: Relaunch Avocado Coffee (Design Test)</h3>
+                    <h3 class="h4 fw-bold text-dark mb-0">Kopi Kenangan: Relaunch Avocado Coffee</h3>
                 </div>
                 <button type="button" class="btn-close" onclick="closeProjectModal('avocadoDemoModal')" aria-label="Close"></button>
             </div>
@@ -1205,7 +1207,7 @@
                     <div class="artwork-modal-info-col">
                         <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2">
                             <span class="badge font-mono" id="avocadoActiveCategory" style="background: rgba(127, 22, 24, 0.12); color: #7F1618; font-size: 0.75rem;">{{ $avocado['gallery_items'][0]['category'] }}</span>
-                            <small class="text-muted font-mono" style="font-size: 0.72rem;">Design test MagangHub &bull; bukan materi resmi</small>
+                            <small class="text-muted font-mono" style="font-size: 0.72rem;">Proyek konsep MagangHub &bull; bukan materi resmi</small>
                         </div>
                         <h4 class="h5 fw-bold text-dark mt-1 mb-2 font-heading" id="avocadoActiveTitle">{{ $avocado['gallery_items'][0]['title'] }}</h4>
                         <p class="text-muted small mb-3 lh-relaxed" id="avocadoActiveDesc">{{ $avocado['gallery_items'][0]['desc'] }}</p>
