@@ -92,6 +92,9 @@
         .ber-swatches b { display: block; font-size: .9rem; }
         .ber-swatches code { font-size: .8rem; color: #5b4c42; }
 
+        .ber .ber-center { text-align: center; }
+        .ber .ber-motion { max-width: 320px; margin-left: auto; margin-right: auto; }
+        .ber-motion video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 14px; background: var(--ber-pine); }
         .ber-quotes { display: grid; gap: 1rem; grid-template-columns: 1fr; }
         @media (min-width: 768px) { .ber-quotes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
         .ber-quote { background: var(--ber-cream); border-radius: 16px; padding: 1.4rem 1.3rem; border-top: 4px solid var(--ber-maroon); }
@@ -238,6 +241,17 @@
         </div>
     </section>
 
+    <section class="ber-center">
+        <h2>Versi bergerak.</h2>
+        <p>Story yang sama saya hidupkan menjadi motion berdurasi 9 detik.</p>
+        <figure class="ber-motion">
+            <video id="berMotion" muted loop playsinline preload="metadata" width="1080" height="1920" aria-label="Animasi Instagram Story Christmas, wrapped in Berries, 9 detik, tanpa suara">
+                <source src="{{ asset('assets/video/christmas-wrapped-in-berries-motion.mp4') }}?v=1" type="video/mp4">
+            </video>
+            <figcaption class="font-mono">Motion Story, 9:16, 9 detik</figcaption>
+        </figure>
+    </section>
+
     @if($hasMockup)
     <section>
         <h2>Tampilannya di ponsel.</h2>
@@ -283,6 +297,17 @@
             });
         });
         box.addEventListener('click', function () { box.close(); });
+    })();
+</script>
+<script>
+    (function () {
+        var v = document.getElementById('berMotion');
+        if (!v) return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.controls = true; return; }
+        v.addEventListener('click', function () { v.paused ? v.play() : v.pause(); });
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function (e) { e[0].isIntersecting ? v.play().catch(function () { v.controls = true; }) : v.pause(); }, { threshold: .4 }).observe(v);
+        } else { v.controls = true; }
     })();
 </script>
 </body>
