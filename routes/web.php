@@ -19,6 +19,7 @@ Route::get('/portfolio', [PortfolioController::class, 'index'])->name('portfolio
 
 Route::get('/portfolio/trac-astra', [PortfolioController::class, 'trac'])->name('portfolio.trac');
 Route::get('/portfolio/othman', [PortfolioController::class, 'othman'])->name('portfolio.othman');
+Route::get('/work/christmas-wrapped-in-berries', [PortfolioController::class, 'berries'])->name('portfolio.berries');
 
 // Optional alias for /welcome
 Route::get('/welcome', function () {

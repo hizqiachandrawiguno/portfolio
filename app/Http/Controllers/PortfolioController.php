@@ -511,6 +511,28 @@ class PortfolioController extends Controller
                 'accent' => '#4A2F1E'
             ],
 
+            // PROYEK KONSEP: CHRISTMAS, WRAPPED IN BERRIES (punya halaman detail sendiri)
+            [
+                'id' => 'proj-berries',
+                'title' => 'Christmas, Wrapped in Berries',
+                'category' => 'graphic',
+                'category_label' => 'Illustration / Social Media Design / Copywriting',
+                'action_type' => 'page',
+                'page_url' => route('portfolio.berries'),
+                'btn_text' => 'View Case Study',
+                'btn_icon' => 'fa-arrow-right',
+                'image' => asset('assets/img/berries/05-post.webp'),
+                'thumb' => asset('assets/img/berries/05-post.webp'),
+                'image_alt' => 'Feed post reading All I Want for Christmas Is Berries, with a peach strawberry tied in a red ribbon on a maroon background',
+                'image_width' => 1440,
+                'image_height' => 1800,
+                'is_featured' => false,
+                'short_desc' => '1 seed, 6 designs: a holiday campaign built from the tiniest detail.',
+                'full_desc' => '1 seed, 6 designs: a holiday campaign built from the tiniest detail.',
+                'tags' => ['Adobe Illustrator'],
+                'accent' => '#792928'
+            ],
+
             // SOROTAN ATAS: KOPI KENANGAN AVOCADO COFFEE (DESIGN TEST MAGANGHUB)
             [
                 'id' => 'proj-avocado',
@@ -1054,6 +1076,11 @@ class PortfolioController extends Controller
     public function othman()
     {
         return view('portfolio.othman');
+    }
+
+    public function berries()
+    {
+        return view('portfolio.berries');
     }
 
     public function trac()
