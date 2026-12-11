@@ -639,7 +639,7 @@ class PortfolioController extends Controller
                 'category_label' => 'Proyek Konsep · Social Media Campaign',
                 'action_type' => 'modal',
                 'modal_target' => '#travelokaDemoModal',
-                'btn_text' => 'Lihat Galeri Traveloka (3 Key Visual)',
+                'btn_text' => 'Lihat Galeri Traveloka (3 Feed + 2 Story)',
                 'btn_icon' => 'fa-images',
                 'image' => asset('images/traveloka_pergi_kapan_saja.webp'),
                 'is_featured' => false,
@@ -670,6 +670,20 @@ class PortfolioController extends Controller
                         'category' => 'Photo Compositing & Lifestyle',
                         'image' => asset('images/traveloka_rekomendasi_wisata.webp'),
                         'desc' => 'Komposisi lifestyle fotografis: model memegang smartphone Traveloka dengan background split antara interior hotel mewah dan Machu Picchu Peru, dipersatukan oleh search bar rekomendasi wisata. Visual memperkuat pesan "semua perjalananmu dimulai dari satu genggaman".'
+                    ],
+                    [
+                        'id' => 'traveloka-story-pergi',
+                        'title' => 'Story 9:16: Pergi Kapan Saja, Traveloka Aja',
+                        'category' => 'Instagram Story 9:16',
+                        'image' => asset('images/traveloka_story_pergi.webp'),
+                        'desc' => 'Adaptasi key visual ke format Story: headline di atas, ponsel di tengah, dan tombol unduh di bawah.'
+                    ],
+                    [
+                        'id' => 'traveloka-story-berangkat',
+                        'title' => 'Story 9:16: Yang Lain Udah Berangkat, Kamu?',
+                        'category' => 'Instagram Story 9:16',
+                        'image' => asset('images/traveloka_story_berangkat.webp'),
+                        'desc' => 'Adaptasi ke format Story: jendela pesawat jadi pusat bidang vertikal, teks disusun di bawahnya.'
                     ]
                 ]
             ],

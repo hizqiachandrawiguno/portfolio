@@ -1442,7 +1442,7 @@
                             Key visual utama kampanye dengan teknik photo compositing: tangan memegang smartphone yang menampilkan UI Traveloka, dikelilingi pesawat, koper, dan paspor 3D pop-out. Tipografi headline besar berlapis bayangan memperkuat call-to-action download aplikasi.
                         </p>
 
-                        <!-- 3 Interactive Artwork Selectors -->
+                        <!-- Interactive Artwork Selectors: 3 feed + 2 story -->
                         <div class="mb-3">
                             <small class="text-muted font-mono fw-bold text-uppercase d-block mb-2" style="font-size: 0.72rem; letter-spacing: 0.05em;">Pilih Key Visual untuk Dilihat:</small>
                             <div class="row g-2">
@@ -1462,6 +1462,18 @@
                                     <div class="ritistic-thumb-card" onclick="selectTravelokaArtwork('{{ asset('images/traveloka_rekomendasi_wisata.webp') }}', 'Key Visual: &quot;Rekomendasi Tempat Wisata Akhir Tahun&quot;', 'Komposisi lifestyle fotografis: model memegang smartphone Traveloka dengan background split antara interior hotel mewah dan Machu Picchu Peru, dipersatukan oleh search bar rekomendasi wisata.', 'Photo Compositing &amp; Lifestyle', this, 'Format: Feed 1:1 &bull; 1024 &times; 1024 px')">
                                         <img src="{{ asset('images/traveloka_rekomendasi_wisata.webp') }}" alt="Rekomendasi Wisata" class="img-fluid rounded-2 border" loading="lazy" decoding="async">
                                         <span class="thumb-label font-mono">Rekomendasi Wisata</span>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="ritistic-thumb-card" onclick="selectTravelokaArtwork('{{ asset('images/traveloka_story_pergi.webp') }}', 'Story 9:16: Pergi Kapan Saja, Traveloka Aja', 'Adaptasi key visual ke format Story: headline di atas, ponsel di tengah, dan tombol unduh di bawah.', 'Instagram Story 9:16', this, 'Format: Story 9:16 &bull; 1080 &times; 1920 px')">
+                                        <img src="{{ asset('images/traveloka_story_pergi.webp') }}" alt="Story Pergi" class="img-fluid rounded-2 border" loading="lazy" decoding="async" style="aspect-ratio:1;object-fit:cover">
+                                        <span class="thumb-label font-mono">Story Pergi</span>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="ritistic-thumb-card" onclick="selectTravelokaArtwork('{{ asset('images/traveloka_story_berangkat.webp') }}', 'Story 9:16: Yang Lain Udah Berangkat, Kamu?', 'Adaptasi ke format Story: jendela pesawat jadi pusat bidang vertikal, teks disusun di bawahnya.', 'Instagram Story 9:16', this, 'Format: Story 9:16 &bull; 1080 &times; 1920 px')">
+                                        <img src="{{ asset('images/traveloka_story_berangkat.webp') }}" alt="Story Berangkat" class="img-fluid rounded-2 border" loading="lazy" decoding="async" style="aspect-ratio:1;object-fit:cover">
+                                        <span class="thumb-label font-mono">Story Berangkat</span>
                                     </div>
                                 </div>
                             </div>
